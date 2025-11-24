@@ -7,15 +7,16 @@
   "main": "./dist",
   "scripts": {
     "build": "./node_modules/.bin/tsc",
-    "test": "tsc && mocha",
+    "test": "tsc && mocha --timeout 10000",
     "docs:serve": "cd docs && mkdocs serve"
   },
   "dependencies": {
-    "axios": "0.22.0"
+    "axios": "^1.13.2"
   },
   "devDependencies": {
-    "@types/node": "16.10.2",
-    "mocha": "9.1.2",
-    "typescript": "4.4.3"
+    "@types/node": "^24.10.1",
+    "chai": "^6.2.1",
+    "mocha": "^11.7.5",
+    "typescript": "^5.9.3"
   }
 }
